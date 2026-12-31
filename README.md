@@ -1,47 +1,79 @@
-<h1 align="center">Hi, I'm Mohamed 👋</h1>
-<h3 align="center">Software Product Engineer · Founder · I build B2B + local-commerce products end to end</h3>
+# Hi, I'm Mohamed 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abusamra14"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=MohamedAbuSamra&style=for-the-badge&color=0a66c2" alt="profile views"/>
-</p>
+**Startup Builder · Product & System Architect · Full-stack TypeScript**
 
----
+I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Zarqa, Jordan**. I build products from zero to production: architecture, delivery, and the business around them. I own problems end to end.
 
-I run a startup and work across the full stack — product, engineering, architecture — while leading and building with my team. I care less about shipping features and more about shipping things people actually use. Most of my work lives at the intersection of B2B SaaS and local commerce.
+I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery platform in Jordan. I helped build **Aumet Pulse** and **Medical Onex**. I care less about shipping features and more about shipping things people actually use.
 
-- 🩺 **Senior Software Engineer @ [Aumet](https://aumet.com)** — a medical B2B SaaS platform. Currently focused on **Pulse**, our pharmacy management product, and the customer activation journey.
-- 🚚 **Founder & sole engineer @ Daqayeq** — a live multi-vendor local delivery platform in Jordan. **~12K users · 48 stores · 20–40 orders/day**, bootstrapped while employed.
-- 🌍 Based in **Zarqa, Jordan**.
-- 🛠️ Roots in electrical engineering, game dev (Unity, Godot, Blender), and ACM/IEEE volunteering at Hashemite University.
-
-### What I've built
-
-- **Daqayeq** — live multi-vendor delivery marketplace (web + ops + logistics), built and run solo on the technical side.
-- **Medical Onex** — a B2B medical marketplace connecting manufacturers and distributors across **36+ countries**. Built and led end to end *(now closed)*.
-- **[Velora](https://github.com/MohamedAbuSamra)** — a TablePlus-style desktop database client. **Next.js 14 · Electron · TypeScript**.
-- **cursor-skills-sync** — tooling for my AI-assisted dev workflow.
-
-### Tech I work with
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedAbuSamra&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAbuSamra&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
+Outside work, I build tools for AI-assisted engineering, and my roots are in electrical engineering, game development, and ACM/IEEE volunteering at Hashemite University.
 
 ---
 
-<p align="center"><i>Founder-engineer. Research-first. Ship things people use.</i></p>
+### 🚀 Products I'm building
+
+#### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder
+An on-demand delivery platform for food, groceries, and parcels in Zarqa, Mafraq, and nearby towns. Arabic-first, built for places where coverage is thin and last-mile logistics still have to work.
+- Live marketplace: **~12K users · 48 stores · 20–40 orders/day**, bootstrapped while employed.
+- Built and run on the technical side: marketplace, logistics, checkout, and growth for an Arabic-speaking audience.
+
+#### 🩺 [Aumet Help](https://aumet-help.onrender.com/en/) · Side project
+An IT support platform for app content. A small product for keeping help material, locales, and support flows in one place.
+- Next.js frontend with a Fastify API, built as a personal n-tier app.
+- Live demo of the support and content workflow.
+
+---
+
+### 🧰 Open source
+
+| Project | What it does |
+|---|---|
+| **[ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync)** | Sync AI agent skills across machines with GitHub. One setup path for Cursor, Claude Code, Codex, and Copilot, so the same rules and skills follow the work. |
+| **[idea-setup-experiment](https://github.com/MohamedAbuSamra/idea-setup-experiment)** | A tool for testing product ideas on mobile and desktop screens, with customer journeys side by side. [Live demo](https://mohamedabusamra.github.io/idea-setup-experiment/). |
+| **[it-support](https://github.com/MohamedAbuSamra/it-support)** | Source for Aumet Help: the IT support platform for app content, with English and Arabic flows. |
+| **[shlenpower-seat-booking](https://github.com/MohamedAbuSamra/shlenpower-seat-booking)** | Event seat booking assignment for Shlenpower Group. Hold seats, enforce limits, and keep the booking flow clear under load. |
+
+---
+
+### 🛠️ Tech stack
+
+**Product & architecture:** zero-to-one products, system design, marketplace and logistics flows, B2B SaaS, growth infrastructure
+
+**Languages:** TypeScript · JavaScript · Python · SQL
+
+**Frontend & mobile:** React · Next.js · Vue · Electron · HTML / CSS
+
+**Backend & APIs:** Node.js · Fastify · REST · Python APIs
+
+**Data:** PostgreSQL · master data · reporting pipelines
+
+**Cloud & DevOps:** AWS · GCP · Docker · GitHub Actions · Render
+
+---
+
+### 💼 Experience
+
+- **Co-founder / Tech & Product Lead**, Daqayeq · *2024 – now*
+  Launched and rebuilt the delivery platform in TypeScript. Marketplace, logistics, checkout, and growth for Arabic-speaking customers in Zarqa and nearby towns.
+- **Product Engineer**, Aumet · *2026*
+  Growth team for Pulse: onboarding cut from hours to minutes, retention work, and adapting the product with pharmacy clients for the Saudi market.
+- **Senior Software Engineer**, Aumet · *2025 – 2026*
+  Technical direction for Pulse. Led engineers, set architecture, and shipped core pharmacy features including an offline-first POS.
+- **Technical Lead**, Medical Onex · *2024 – 2025*
+  Led the tech department for a B2B medical marketplace connecting manufacturers and distributors across **36+ countries**. Migrated AWS to GCP and built product and profile generation pipelines. *(now closed)*
+- **Founding Engineer**, Medical Onex · *2021 – 2024*
+  Backend APIs, custom CRMs, and master data for the marketplace, built from the first production version.
+
+🎓 B.Sc. Software Engineering, Hashemite University · earlier Electrical Engineering · 🌍 Arabic, English
+
+---
+
+### 🌐 Find me
+
+[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [Aumet Help](https://aumet-help.onrender.com/en/)
+
+### 🏙️ My year in code
+
+![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline.svg)
+
+<sub>My contribution graph as a city, redrawn every night by [skyline](https://github.com/pinkpixel-dev/skyline).</sub>
