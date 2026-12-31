@@ -16,11 +16,6 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 - **70 partner stores · 75+ drivers**
 - Rebuilt in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
 
-#### 🩺 [IT Support](https://aumet-help.onrender.com/en/) · Side project
-A help platform for app content. Guides, steps, and support material for products such as Pulse and marketplace, in English and Arabic.
-- Next.js frontend with a Fastify API
-- [Source](https://github.com/MohamedAbuSamra/it-support)
-
 ---
 
 ### 🧰 Selected work
@@ -28,7 +23,6 @@ A help platform for app content. Guides, steps, and support material for product
 | Project | What it does |
 |---|---|
 | **[Velora](https://github.com/velora-app/velora)** | TablePlus-style desktop database client. TypeScript, Next.js, and Electron. Query editor, table viewer, and support for PostgreSQL, MySQL, SQLite, MongoDB, and Redis. |
-| **[it-support](https://github.com/MohamedAbuSamra/it-support)** | IT Support platform: Next.js App Router, Fastify, PostgreSQL, English and Arabic. [Live demo](https://aumet-help.onrender.com/en/). |
 | **[shlenpower-seat-booking](https://github.com/MohamedAbuSamra/shlenpower-seat-booking)** | Event seat booking: 10-minute holds, confirmations, waitlist, live seat sync. NestJS, Next.js, PostgreSQL, Redis, Arabic and English. |
 | **[idea-setup-experiment](https://github.com/MohamedAbuSamra/idea-setup-experiment)** | Tool for testing product ideas on mobile and desktop, with customer journeys side by side. [Live demo](https://mohamedabusamra.github.io/idea-setup-experiment/). |
 | **[aumet-pulse-landing](https://github.com/MohamedAbuSamra/aumet-pulse-landing)** | Arabic-first landing pages for Aumet Pulse, with English toggle and product demo. [B2B page](https://mohamedabusamra.github.io/aumet-pulse-landing/b2b.html). |
@@ -89,7 +83,7 @@ A help platform for app content. Guides, steps, and support material for product
 
 ### 🌐 Find me
 
-[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [IT Support](https://aumet-help.onrender.com/en/)
+[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com)
 
 ### 🏙️ My year in code
 
