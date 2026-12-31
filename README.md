@@ -4,7 +4,7 @@
 
 I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Amman and Zarqa, Jordan**. I work remotely. I build products from zero to production, lead engineering teams, define architecture, and turn business goals into software people actually use.
 
-I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I also built **Medical Onex**, first as a founding engineer and later as technical lead. I recently closed a chapter at **Aumet** as Senior Software Engineer and Product Engineer on **[Aumet Pulse](https://pulse.aumet.com)**.
+I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I also built **Medical Onex**, first as a founding engineer and later as technical lead. I recently closed a chapter at **[Aumet](https://aumet.com)** as Senior Software Engineer and Product Engineer on **[Aumet Pulse](https://pulse.aumet.com)**.
 
 ---
 
@@ -18,7 +18,7 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. *(now closed)*
 
 #### 💊 [Aumet Pulse](https://pulse.aumet.com) · Senior Software Engineer, then Product Engineer
-Pharmacy product at Aumet. I led the TypeScript team, then worked on growth, onboarding, and the Saudi market. Live at [pulse.aumet.com](https://pulse.aumet.com).
+Pharmacy product at [Aumet](https://aumet.com). I led the TypeScript team, then worked on growth, onboarding, and the Saudi market. Live at [pulse.aumet.com](https://pulse.aumet.com) and [aumet.com](https://aumet.com).
 
 #### 🤖 [ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync) · AI-native replacement
 Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot.
@@ -76,7 +76,7 @@ Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex
 
 ### 🌐 Find me
 
-[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com)
+[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [aumet.com](https://aumet.com) · [pulse.aumet.com](https://pulse.aumet.com)
 
 ### 🏙️ My year in code
 
