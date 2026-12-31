@@ -17,7 +17,7 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 - Customer app: [App Store](https://apps.apple.com/jo/app/id6446418072) · [Google Play](https://play.google.com/store/apps/details?id=com.casper.customer)
 
 #### 🏥 Medical Onex · Founding Engineer, then Technical Lead
-I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. Related organization: [Onex](https://github.com/Medical-OnEx). It ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com. *(now closed)*
+I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. Related organization: [Onex](https://github.com/Medical-OnEx). It ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com.
 
 #### 💊 [Aumet Pulse](https://pulse.aumet.com) · Senior Software Engineer, then Product Engineer
 Pharmacy product at [Aumet](https://aumet.com). I led the TypeScript team, then worked on growth, onboarding, and the Saudi market. Live at [pulse.aumet.com](https://pulse.aumet.com) and [aumet.com](https://aumet.com).
@@ -69,7 +69,7 @@ Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex
 ### 🏢 Organizations
 
 - **[Daqayeq](https://github.com/daqayeq)** · Co-founder. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
-- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform. Ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com. *(now closed)*
+- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform. Ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com.
 - **[Zahra](https://github.com/velora-app)** · Velora and related apps.
 - **IEEE**, Hashemite University · *Aug 2018 – Aug 2019* · IT Support Specialist
 - **ACM**, Hashemite University · *Mar 2019 – Aug 2019* · Team Coordinator, co-initiated the student chapter
