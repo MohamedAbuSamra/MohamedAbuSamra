@@ -73,7 +73,7 @@ Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSa
 
 - **[Daqayeq](https://github.com/daqayeq)** · Co-founder · *Sep 2023 – now*. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
 - **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead · *Jun 2021 – Mar 2025*. Healthcare GTM platform.
-- **[Zahra](https://github.com/velora-app)** · Velora and related apps.
+- **[Zahra](https://github.com/velora-app)** · Personal Mac apps: [Velora](https://github.com/velora-app/velora) for databases, [Yasmeen](https://github.com/velora-app/yasmeen) for local ports, and [Manakeer](https://github.com/velora-app/manakeer) for today’s calendar.
 - **IEEE**, Hashemite University · *Aug 2018 – Aug 2019* · IT Support Specialist
 - **ACM**, Hashemite University · *Mar 2019 – Aug 2019* · Team Coordinator, co-initiated the student chapter
 
