@@ -87,6 +87,6 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 
 ### 🏙️ My years in code
 
-![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline.svg)
+![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline.svg?v=merged)
 
 <sub>All years from 2018 to today, in one skyline. Redrawn every night.</sub>
