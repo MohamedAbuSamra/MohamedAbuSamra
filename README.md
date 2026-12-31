@@ -85,8 +85,8 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 
 [LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com)
 
-### 🏙️ My years in code
+### 🏙️ My year in code
 
-![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline-all.svg)
+![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline-year.svg)
 
-<sub>All years from 2018 to today, in one skyline. Redrawn every night.</sub>
+<sub>This year’s city, plus every contribution since 2018. Redrawn every night.</sub>

@@ -186,82 +186,68 @@ def renderYear(year: int, calendar: dict) -> str:
     return "\n".join(parts)
 
 
-def renderMerged(yearCalendars: list[tuple[int, dict]]) -> str:
-    padX = 16
-    headerHeight = 46
-    rowHeight = 50
-    rowGap = 4
-    footer = 14
-    yearLabelWidth = 46
-    countWidth = 78
-    weekWidth = 12
-    weekGap = 2
-    maxWeeks = max((len(calendar["weeks"]) for _year, calendar in yearCalendars), default=53)
-    width = padX * 2 + yearLabelWidth + maxWeeks * (weekWidth + weekGap) + countWidth
-    height = headerHeight + len(yearCalendars) * rowHeight + (len(yearCalendars) - 1) * rowGap + footer
-    peak = max(
-        (weekTotal(week) for _year, calendar in yearCalendars for week in calendar["weeks"]),
-        default=1,
-    )
+def renderYearLine(yearCalendars: list[tuple[int, dict]], width: int) -> str:
+    padX = 28
+    chartTop = 46
+    chartBottom = 108
+    height = 136
+    peak = max((calendar["totalContributions"] for _year, calendar in yearCalendars), default=1)
     lifetimeTotal = sum(calendar["totalContributions"] for _year, calendar in yearCalendars)
     firstYear = yearCalendars[0][0]
     lastYear = yearCalendars[-1][0]
-    maxBuilding = 30
-    skylineX = padX + yearLabelWidth
+    span = max(len(yearCalendars) - 1, 1)
+    points = []
+    for index, (year, calendar) in enumerate(yearCalendars):
+        x = padX + index * (width - padX * 2) / span
+        ratio = calendar["totalContributions"] / peak if peak else 0
+        y = chartBottom - ratio * (chartBottom - chartTop)
+        points.append((year, calendar["totalContributions"], x, y))
 
+    polyline = " ".join(f"{x:.1f},{y:.1f}" for _year, _total, x, y in points)
     parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{LOGIN} contributions from {firstYear} to today">',
+        f'<g transform="translate(0 0)">',
         "<defs>",
-        '<linearGradient id="skyMerged" x1="0" y1="0" x2="0" y2="1">',
+        '<linearGradient id="skyYears" x1="0" y1="0" x2="0" y2="1">',
         f'<stop offset="0%" stop-color="{THEME["skyTop"]}"/>',
         f'<stop offset="100%" stop-color="{THEME["skyBottom"]}"/>',
         "</linearGradient>",
         "</defs>",
-        f'<rect width="{width}" height="{height}" rx="12" fill="url(#skyMerged)"/>',
+        f'<rect width="{width}" height="{height}" rx="12" fill="url(#skyYears)"/>',
         starField(width, height),
-        f'<text x="{padX}" y="28" fill="{THEME["title"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">{firstYear} – {lastYear}</text>',
-        f'<text x="{width - padX}" y="28" fill="{THEME["muted"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" text-anchor="end">{lifetimeTotal:,} contributions</text>',
+        f'<text x="18" y="20" fill="{THEME["title"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">{firstYear} – {lastYear}</text>',
+        f'<text x="{width - 18}" y="20" fill="{THEME["muted"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" text-anchor="end">{lifetimeTotal:,} contributions over the years</text>',
+        f'<polyline points="{polyline}" fill="none" stroke="{THEME["roof"]}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>',
     ]
-
-    for rowIndex, (year, calendar) in enumerate(yearCalendars):
-        rowTop = headerHeight + rowIndex * (rowHeight + rowGap)
-        streetY = rowTop + 36
+    for year, total, x, y in points:
+        parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{THEME["street"]}"/>')
         parts.append(
-            f'<text x="{padX}" y="{streetY - 8}" fill="{THEME["title"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">{year}</text>'
+            f'<text x="{x:.1f}" y="{y - 8:.1f}" fill="{THEME["title"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" text-anchor="middle">{total:,}</text>'
         )
         parts.append(
-            f'<text x="{width - padX}" y="{streetY - 8}" fill="{THEME["muted"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" text-anchor="end">{calendar["totalContributions"]:,}</text>'
+            f'<text x="{x:.1f}" y="{height - 10}" fill="{THEME["label"]}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" text-anchor="middle">{year}</text>'
         )
-
-        for weekIndex, week in enumerate(calendar["weeks"]):
-            days = week["contributionDays"]
-            total = weekTotal(week)
-            buildingH = buildingHeight(total, peak, maxBuilding)
-            x = skylineX + weekIndex * (weekWidth + weekGap)
-            y = streetY - buildingH
-            shade = THEME["buildingA"] if weekIndex % 2 == 0 else THEME["buildingB"]
-            parts.append(
-                f'<rect x="{x}" y="{y}" width="{weekWidth}" height="{buildingH}" rx="1.2" fill="{shade}"/>'
-            )
-            parts.append(
-                f'<rect x="{x}" y="{y}" width="{weekWidth}" height="1.6" fill="{THEME["roof"]}"/>'
-            )
-            windowSlots = min(7, max(0, (buildingH - 6) // 6))
-            for dayIndex, day in enumerate(days[:windowSlots]):
-                level = LEVELS.get(day["contributionLevel"], 0)
-                wy = streetY - 6 - dayIndex * 6
-                if wy < y + 3:
-                    continue
-                parts.append(
-                    f'<rect x="{x + 3}" y="{wy}" width="6" height="3.5" rx="0.8" fill="{THEME["windows"][level]}"/>'
-                )
-
-        parts.append(
-            f'<rect x="{skylineX - 2}" y="{streetY}" width="{maxWeeks * (weekWidth + weekGap)}" height="2" rx="1" fill="{THEME["street"]}"/>'
-        )
-
-    parts.append("</svg>")
+    parts.append("</g>")
     return "\n".join(parts)
+
+
+def renderProfile(yearCalendars: list[tuple[int, dict]]) -> str:
+    latestYear, latestCalendar = yearCalendars[-1]
+    yearSvg = renderYear(latestYear, latestCalendar)
+    width = int(yearSvg.split('width="', 1)[1].split('"', 1)[0])
+    yearHeight = 198
+    gap = 10
+    lineHeight = 136
+    height = yearHeight + gap + lineHeight
+    yearInner = yearSvg.split(">", 1)[1].rsplit("</svg>", 1)[0]
+    firstYear = yearCalendars[0][0]
+    return "\n".join(
+        [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{LOGIN} contributions in {latestYear}, and yearly totals from {firstYear} to today">',
+            yearInner,
+            f'<g transform="translate(0 {yearHeight + gap})">{renderYearLine(yearCalendars, width)}</g>',
+            "</svg>",
+        ]
+    )
 
 
 def main() -> None:
@@ -276,11 +262,11 @@ def main() -> None:
         path.write_text(svg, encoding="utf-8")
         yearCalendars.append((year, calendar))
         print(f"wrote {path} ({calendar['totalContributions']} contributions)")
-    mergedSvg = renderMerged(yearCalendars)
-    for name in ("skyline.svg", "skyline-all.svg"):
-        combined = OUTPUT_DIR / name
-        combined.write_text(mergedSvg, encoding="utf-8")
-        print(f"wrote {combined}")
+    profileSvg = renderProfile(yearCalendars)
+    for name in ("skyline.svg", "skyline-year.svg"):
+        path = OUTPUT_DIR / name
+        path.write_text(profileSvg, encoding="utf-8")
+        print(f"wrote {path}")
 
 
 if __name__ == "__main__":

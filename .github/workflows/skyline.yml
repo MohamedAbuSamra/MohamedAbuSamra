@@ -39,7 +39,7 @@ jobs:
         run: |
           cd out
           git init -q -b output
-          git add skyline.svg skyline-all.svg skyline-*.svg
+          git add skyline.svg skyline-year.svg skyline-*.svg
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
               commit -qm "Update yearly skylines"
