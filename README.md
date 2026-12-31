@@ -25,6 +25,9 @@ Pharmacy product at [Aumet](https://aumet.com). I led the TypeScript team, then 
 #### 🤖 [ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync) · AI-native replacement
 Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot.
 
+#### 🎮 [Space Shooting Game](https://mabusamra.itch.io/space-game) · Unity prototype
+Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSamra/deliver-package).
+
 ---
 
 ### 🛠️ Tech stack
@@ -58,7 +61,7 @@ Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex
 - **Founding Engineer**, Medical Onex · *Jun 2021 – Dec 2023*
   One of 4 founding engineers on the B2B marketplace for manufacturers and distributors in ~36 countries. Backend API, custom CRMs, master data, and magic-link auth. 20,000+ registered users.
 - **Game Designer / Team Lead**, independent projects · *Feb 2019 – Jan 2021*
-  Led a team of 3 and shipped 2 indie games on itch.io with Unity and Godot. Gameplay UX, 3D, and animation in Blender.
+  Led a team of 3 and shipped 2 indie games on itch.io with Unity and Godot. Gameplay UX, 3D, and animation in Blender. One of them is [Space Shooting Game](https://mabusamra.itch.io/space-game), with source in [deliver-package](https://github.com/MohamedAbuSamra/deliver-package).
 - **Assistant Administrator**, Aumet · *Jan 2016 – Feb 2018*
   Early operations and logistics during Aumet's 500 Startups period.
 
@@ -78,7 +81,7 @@ Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex
 
 ### 🌐 Find me
 
-[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [aumet.com](https://aumet.com) · [pulse.aumet.com](https://pulse.aumet.com)
+[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [aumet.com](https://aumet.com) · [pulse.aumet.com](https://pulse.aumet.com) · [itch.io](https://mabusamra.itch.io/space-game)
 
 ### 🏙️ My year in code
 
