@@ -17,19 +17,8 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 #### 🏥 Medical Onex · Founding Engineer, then Technical Lead
 I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. *(now closed)*
 
----
-
-### 🧰 Selected work
-
-| Project | What it does |
-|---|---|
-| **[Velora](https://github.com/velora-app/velora)** | TablePlus-style desktop database client. TypeScript, Next.js, and Electron. Query editor, table viewer, and support for PostgreSQL, MySQL, SQLite, MongoDB, and Redis. |
-| **[shlenpower-seat-booking](https://github.com/MohamedAbuSamra/shlenpower-seat-booking)** | Event seat booking: 10-minute holds, confirmations, waitlist, live seat sync. NestJS, Next.js, PostgreSQL, Redis, Arabic and English. |
-| **[idea-setup-experiment](https://github.com/MohamedAbuSamra/idea-setup-experiment)** | Tool for testing product ideas on mobile and desktop, with customer journeys side by side. [Live demo](https://mohamedabusamra.github.io/idea-setup-experiment/). |
-| **[aumet-pulse-landing](https://github.com/MohamedAbuSamra/aumet-pulse-landing)** | Arabic-first landing pages for Aumet Pulse, with English toggle and product demo. [B2B page](https://mohamedabusamra.github.io/aumet-pulse-landing/b2b.html). |
-| **[ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync)** | Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot. |
-| **[onboarding-mock](https://github.com/MohamedAbuSamra/onboarding-mock)** | Static prototype of Aumet Pulse pharmacy onboarding: welcome, inventory upload, completion, and optional POS settings. |
-| **[Multilingualdemoscreen](https://github.com/MohamedAbuSamra/Multilingualdemoscreen)** | Interactive inventory UX demo for multilingual workflow testing. [Live demo](https://multilingualdemoscreen.onrender.com). |
+#### 🤖 [ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync) · AI-native replacement
+Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot.
 
 ---
 
