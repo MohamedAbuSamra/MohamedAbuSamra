@@ -6,6 +6,8 @@ I am a software engineer and technical leader with nearly 10 years in the startu
 
 I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I also built **Medical Onex**, first as a founding engineer and later as technical lead. I recently closed a chapter at **[Aumet](https://aumet.com)** as Senior Software Engineer and Product Engineer on **[Aumet Pulse](https://pulse.aumet.com)**.
 
+Master CV: [Google Drive](https://drive.google.com/file/d/1gUTWc8PSD876x3aFVgUpTVkTOygqX3jN/view) · [LinkedIn](https://www.linkedin.com/in/abusamra14)
+
 ---
 
 ### 🚀 Products
@@ -81,7 +83,7 @@ Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSa
 
 ### 🌐 Find me
 
-[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [aumet.com](https://aumet.com) · [pulse.aumet.com](https://pulse.aumet.com) · [itch.io](https://mabusamra.itch.io/space-game)
+[Master CV](https://drive.google.com/file/d/1gUTWc8PSD876x3aFVgUpTVkTOygqX3jN/view) · [LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [aumet.com](https://aumet.com) · [pulse.aumet.com](https://pulse.aumet.com) · [itch.io](https://mabusamra.itch.io/space-game)
 
 ### 🏙️ My year in code
 
