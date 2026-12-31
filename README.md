@@ -2,7 +2,7 @@
 
 **Startup Builder · Product & System Architect · Full-stack TypeScript**
 
-I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Zarqa, Jordan**. I build products from zero to production: architecture, delivery, and the business around them. I own problems end to end.
+I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Amman and Zarqa, Jordan**. I work remotely. I build products from zero to production: architecture, delivery, and the business around them. I own problems end to end.
 
 I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery platform in Jordan. I helped build **Aumet Pulse** and **Medical Onex**. I care less about shipping features and more about shipping things people actually use.
 
