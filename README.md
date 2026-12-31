@@ -4,7 +4,7 @@
 
 I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Amman and Zarqa, Jordan**. I work remotely. I build products from zero to production, lead engineering teams, define architecture, and turn business goals into software people actually use.
 
-I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I was a founding engineer and later technical lead at **Medical Onex**, and I recently closed a chapter at **Aumet** as Senior Software Engineer and Product Engineer on Pulse.
+I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I was a founding engineer and later technical lead at **Medical Onex**, and I recently closed a chapter at **Aumet** as Senior Software Engineer and Product Engineer on Aumet Pulse.
 
 ---
 
@@ -27,7 +27,7 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 | **[idea-setup-experiment](https://github.com/MohamedAbuSamra/idea-setup-experiment)** | Tool for testing product ideas on mobile and desktop, with customer journeys side by side. [Live demo](https://mohamedabusamra.github.io/idea-setup-experiment/). |
 | **[aumet-pulse-landing](https://github.com/MohamedAbuSamra/aumet-pulse-landing)** | Arabic-first landing pages for Aumet Pulse, with English toggle and product demo. [B2B page](https://mohamedabusamra.github.io/aumet-pulse-landing/b2b.html). |
 | **[ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync)** | Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot. |
-| **[onboarding-mock](https://github.com/MohamedAbuSamra/onboarding-mock)** | Static prototype of Pulse pharmacy onboarding: welcome, inventory upload, completion, and optional POS settings. |
+| **[onboarding-mock](https://github.com/MohamedAbuSamra/onboarding-mock)** | Static prototype of Aumet Pulse pharmacy onboarding: welcome, inventory upload, completion, and optional POS settings. |
 | **[Multilingualdemoscreen](https://github.com/MohamedAbuSamra/Multilingualdemoscreen)** | Interactive inventory UX demo for multilingual workflow testing. [Live demo](https://multilingualdemoscreen.onrender.com). |
 
 ---
@@ -55,9 +55,9 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 - **Co-founder / Tech & Product Lead**, Daqayeq · *Sep 2023 – now*
   Brought on-demand delivery to Dhlail, then rebuilt the platform in TypeScript. Checkout, logistics, Arabic-first clients, and growth tracking. Part-time, remote from Zarqa.
 - **Product Engineer, Growth**, Aumet · *Apr 2026 – Dec 2026*
-  Cut Pulse onboarding from 2 hours to minutes and stage-1 drop-off from 97% to 56%. Built growth infrastructure with PostHog, AppsFlyer, and MoEngage. Pharmacy discovery, POS PRD, and Saudi market work.
+  Cut Aumet Pulse onboarding from 2 hours to minutes and stage-1 drop-off from 97% to 56%. Built growth infrastructure with PostHog, AppsFlyer, and MoEngage. Pharmacy discovery, POS PRD, and Saudi market work.
 - **Senior Software Engineer**, Aumet · *Jun 2025 – Apr 2026*
-  Led 5 TypeScript engineers on Pulse. Layered client architecture, role-based permissions, core pharmacy features in 6 languages, and an offline-first POS.
+  Led 5 TypeScript engineers on Aumet Pulse. Layered client architecture, role-based permissions, core pharmacy features in 6 languages, and an offline-first POS.
 - **Technical Lead**, Medical Onex · *Jan 2024 – Mar 2025*
   Led the technology department and 3 full-stack engineers. Migrated AWS to GCP, then wound the platform down. LLM product and profile pipelines powered 200,000+ SEO pages. Techstars, Hub71, Oryx Fund.
 - **Founding Engineer**, Medical Onex · *Jun 2021 – Dec 2023*
