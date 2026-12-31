@@ -10,22 +10,22 @@ I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in 
 
 ### 🚀 Products
 
-#### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead
+#### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead · *Sep 2023 – now*
 On-demand delivery for Dhlail and nearby towns. Customers order from partner stores; drivers pick up and deliver. A partner leads business operations.
 - Related organization: [github.com/daqayeq](https://github.com/daqayeq)
 - Rebuilt from [daqayeq.online](https://daqayeq.online) to [daqayeq.com](https://daqayeq.com) in TypeScript: customer, delivery, and store-manager apps plus a web dashboard.
 - Customer app: [App Store](https://apps.apple.com/jo/app/id6446418072) · [Google Play](https://play.google.com/store/apps/details?id=com.casper.customer)
 
-#### 🏥 Medical Onex · Founding Engineer, then Technical Lead
+#### 🏥 Medical Onex · Founding Engineer, then Technical Lead · *Jun 2021 – Mar 2025*
 I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. Related organization: [Onex](https://github.com/Medical-OnEx).
 
-#### 💊 [Aumet Pulse](https://pulse.aumet.com) · Senior Software Engineer, then Product Engineer
+#### 💊 [Aumet Pulse](https://pulse.aumet.com) · Senior Software Engineer, then Product Engineer · *Jun 2025 – Dec 2026*
 Pharmacy product at [Aumet](https://aumet.com). I led the TypeScript team, then worked on growth, onboarding, and the Saudi market. Live at [pulse.aumet.com](https://pulse.aumet.com) and [aumet.com](https://aumet.com).
 
-#### 🤖 [ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync) · AI-native replacement
+#### 🤖 [ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync) · AI-native replacement · *Feb 2026*
 Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex, and Copilot.
 
-#### 🎮 [Space Shooting Game](https://mabusamra.itch.io/space-game) · Unity prototype
+#### 🎮 [Space Shooting Game](https://mabusamra.itch.io/space-game) · Unity prototype · *Oct 2020*
 Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSamra/deliver-package).
 
 ---
@@ -61,7 +61,7 @@ Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSa
 - **Founding Engineer**, Medical Onex · *Jun 2021 – Dec 2023*
   One of 4 founding engineers on the B2B marketplace for manufacturers and distributors in ~36 countries. Backend API, custom CRMs, master data, and magic-link auth. 20,000+ registered users.
 - **Game Designer / Team Lead**, independent projects · *Feb 2019 – Jan 2021*
-  Led a team of 3 and shipped 2 indie games on itch.io with Unity and Godot. Gameplay UX, 3D, and animation in Blender. One of them is [Space Shooting Game](https://mabusamra.itch.io/space-game), with source in [deliver-package](https://github.com/MohamedAbuSamra/deliver-package).
+  Led a team of 3 and shipped 2 indie games on itch.io with Unity and Godot. Gameplay UX, 3D, and animation in Blender. One of them is [Space Shooting Game](https://mabusamra.itch.io/space-game) (*Oct 2020*), with source in [deliver-package](https://github.com/MohamedAbuSamra/deliver-package).
 - **Assistant Administrator**, Aumet · *Jan 2016 – Feb 2018*
   Early operations and logistics during Aumet's 500 Startups period.
 
@@ -71,8 +71,8 @@ Windows space shooter. Source: [deliver-package](https://github.com/MohamedAbuSa
 
 ### 🏢 Organizations
 
-- **[Daqayeq](https://github.com/daqayeq)** · Co-founder. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
-- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform.
+- **[Daqayeq](https://github.com/daqayeq)** · Co-founder · *Sep 2023 – now*. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
+- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead · *Jun 2021 – Mar 2025*. Healthcare GTM platform.
 - **[Zahra](https://github.com/velora-app)** · Velora and related apps.
 - **IEEE**, Hashemite University · *Aug 2018 – Aug 2019* · IT Support Specialist
 - **ACM**, Hashemite University · *Mar 2019 – Aug 2019* · Team Coordinator, co-initiated the student chapter
