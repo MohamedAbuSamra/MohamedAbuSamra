@@ -13,7 +13,8 @@ I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in 
 #### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead
 On-demand delivery for Dhlail and nearby towns. Customers order from partner stores; drivers pick up and deliver. A partner leads business operations.
 - Related organization: [github.com/daqayeq](https://github.com/daqayeq)
-- Rebuilt from [daqayeq.online](https://daqayeq.online) to [daqayeq.com](https://daqayeq.com) in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
+- Rebuilt from [daqayeq.online](https://daqayeq.online) to [daqayeq.com](https://daqayeq.com) in TypeScript: customer, delivery, and store-manager apps plus a web dashboard.
+- Customer app: [App Store](https://apps.apple.com/jo/app/id6446418072) · [Google Play](https://play.google.com/store/apps/details?id=com.casper.customer)
 
 #### 🏥 Medical Onex · Founding Engineer, then Technical Lead
 I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. Related organization: [Onex](https://github.com/Medical-OnEx). It ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com. *(now closed)*
