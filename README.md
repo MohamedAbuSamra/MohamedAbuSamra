@@ -1,4 +1,4 @@
-# Hi, I'm Mohamed 👋
+# Hi, I'm AbuSamra 👋
 
 **Product Engineer · Tech Lead · Full-stack TypeScript and Python**
 
