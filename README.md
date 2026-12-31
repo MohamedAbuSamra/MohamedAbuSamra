@@ -17,8 +17,8 @@ An on-demand delivery platform for food, groceries, and parcels in Zarqa, Mafraq
 - Live marketplace: **~12K users · 48 stores · 20–40 orders/day**, bootstrapped while employed.
 - Built and run on the technical side: marketplace, logistics, checkout, and growth for an Arabic-speaking audience.
 
-#### 🩺 [Aumet Help](https://aumet-help.onrender.com/en/) · Side project
-An IT support platform for app content. A small product for keeping help material, locales, and support flows in one place.
+#### 🩺 [IT Support](https://aumet-help.onrender.com/en/) · Side project
+A help platform for app content. Guides, steps, and support material for products such as Pulse and marketplace, in one place.
 - Next.js frontend with a Fastify API, built as a personal n-tier app.
 - Live demo of the support and content workflow.
 
@@ -30,7 +30,7 @@ An IT support platform for app content. A small product for keeping help materia
 |---|---|
 | **[ai-agent-skills-sync](https://github.com/MohamedAbuSamra/ai-agent-skills-sync)** | Sync AI agent skills across machines with GitHub. One setup path for Cursor, Claude Code, Codex, and Copilot, so the same rules and skills follow the work. |
 | **[idea-setup-experiment](https://github.com/MohamedAbuSamra/idea-setup-experiment)** | A tool for testing product ideas on mobile and desktop screens, with customer journeys side by side. [Live demo](https://mohamedabusamra.github.io/idea-setup-experiment/). |
-| **[it-support](https://github.com/MohamedAbuSamra/it-support)** | Source for Aumet Help: the IT support platform for app content, with English and Arabic flows. |
+| **[it-support](https://github.com/MohamedAbuSamra/it-support)** | Source for IT Support: the help platform for app content, with English and Arabic flows. |
 | **[shlenpower-seat-booking](https://github.com/MohamedAbuSamra/shlenpower-seat-booking)** | Event seat booking assignment for Shlenpower Group. Hold seats, enforce limits, and keep the booking flow clear under load. |
 
 ---
@@ -70,7 +70,7 @@ An IT support platform for app content. A small product for keeping help materia
 
 ### 🌐 Find me
 
-[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [Aumet Help](https://aumet-help.onrender.com/en/)
+[LinkedIn](https://www.linkedin.com/in/abusamra14) · [daqayeq.com](https://daqayeq.com) · [IT Support](https://aumet-help.onrender.com/en/)
 
 ### 🏙️ My year in code
 
