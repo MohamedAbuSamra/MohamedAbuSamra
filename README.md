@@ -89,4 +89,4 @@ On-demand delivery for Dhlail and nearby towns. Customers order from partner sto
 
 ![My skyline](https://raw.githubusercontent.com/MohamedAbuSamra/MohamedAbuSamra/output/skyline.svg)
 
-<sub>Contribution graphs as cities, from 2018 to today. Redrawn every night.</sub>
+<sub>All years from 2018 to today, in one skyline. Redrawn every night.</sub>
