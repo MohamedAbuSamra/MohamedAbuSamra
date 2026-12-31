@@ -276,9 +276,11 @@ def main() -> None:
         path.write_text(svg, encoding="utf-8")
         yearCalendars.append((year, calendar))
         print(f"wrote {path} ({calendar['totalContributions']} contributions)")
-    combined = OUTPUT_DIR / "skyline.svg"
-    combined.write_text(renderMerged(yearCalendars), encoding="utf-8")
-    print(f"wrote {combined}")
+    mergedSvg = renderMerged(yearCalendars)
+    for name in ("skyline.svg", "skyline-all.svg"):
+        combined = OUTPUT_DIR / name
+        combined.write_text(mergedSvg, encoding="utf-8")
+        print(f"wrote {combined}")
 
 
 if __name__ == "__main__":
