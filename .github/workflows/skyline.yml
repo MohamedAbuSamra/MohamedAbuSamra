@@ -1,11 +1,16 @@
-# Redraws the skyline every night and publishes skyline.svg to an `output`
-# branch so main stays clean. Based on skyline's examples/profile-workflow.yml.
+# Redraws yearly contribution skylines every night and publishes them to an
+# `output` branch so main stays clean.
 name: skyline
 
 on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - generateSkyline.py
+      - .github/workflows/skyline.yml
 
 permissions:
   contents: write
@@ -14,29 +19,28 @@ jobs:
   skyline:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-go@v7
-        with:
-          go-version: stable
+      - uses: actions/checkout@v4
 
-      - name: Draw skyline
-        # Themes: neon, synthwave, matrix, amber, ice, sunset, toxic, vapor,
-        # crimson, mono, prism, rainbow
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draw yearly skylines
         env:
-          # Optional: add a SKYLINE_TOKEN secret (classic PAT, read:user) to
-          # include private contributions. Falls back to the workflow token.
           GITHUB_TOKEN: ${{ secrets.SKYLINE_TOKEN || secrets.GITHUB_TOKEN }}
-        # Pinned to an exact commit (2026-10-03) instead of @latest, so new
-        # upstream code never runs on this account without a deliberate bump.
-        run: go run github.com/pinkpixel-dev/skyline@4037d6c88f50c14bff1bce211b62a86f1f3c06fb -theme neon -svg skyline.svg "${{ github.repository_owner }}"
+          SKYLINE_LOGIN: ${{ github.repository_owner }}
+          SKYLINE_START_YEAR: "2018"
+          SKYLINE_OUTPUT: out
+        run: python3 generateSkyline.py
 
       - name: Publish to output branch
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir out && mv skyline.svg out/ && cd out
+          cd out
           git init -q -b output
-          git add skyline.svg
+          git add skyline.svg skyline-*.svg
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -qm "Update skyline"
+              commit -qm "Update yearly skylines"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
