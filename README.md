@@ -12,10 +12,11 @@ I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in 
 
 #### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead
 On-demand delivery for Dhlail and nearby towns. Customers order from partner stores; drivers pick up and deliver. A partner leads business operations.
+- Related organization: [github.com/daqayeq](https://github.com/daqayeq)
 - Rebuilt from [daqayeq.online](https://daqayeq.online) to [daqayeq.com](https://daqayeq.com) in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
 
 #### 🏥 Medical Onex · Founding Engineer, then Technical Lead
-I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. *(now closed)*
+I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. Related organization: [Onex](https://github.com/Medical-OnEx). It ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com. *(now closed)*
 
 #### 💊 [Aumet Pulse](https://pulse.aumet.com) · Senior Software Engineer, then Product Engineer
 Pharmacy product at [Aumet](https://aumet.com). I led the TypeScript team, then worked on growth, onboarding, and the Saudi market. Live at [pulse.aumet.com](https://pulse.aumet.com) and [aumet.com](https://aumet.com).
@@ -67,7 +68,7 @@ Sync AI agent skills across machines with GitHub, for Cursor, Claude Code, Codex
 ### 🏢 Organizations
 
 - **[Daqayeq](https://github.com/daqayeq)** · Co-founder. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
-- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform. *(now closed)*
+- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform. Ran on medicalonex.com, api.medicalonex.com, and hero.medicalonex.com. *(now closed)*
 - **[Zahra](https://github.com/velora-app)** · Velora and related apps.
 - **IEEE**, Hashemite University · *Aug 2018 – Aug 2019* · IT Support Specialist
 - **ACM**, Hashemite University · *Mar 2019 – Aug 2019* · Team Coordinator, co-initiated the student chapter
