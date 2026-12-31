@@ -12,7 +12,7 @@ I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in 
 
 #### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead
 On-demand delivery for Dhlail and nearby towns. Customers order from partner stores; drivers pick up and deliver. A partner leads business operations.
-- Rebuilt in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
+- Rebuilt from [daqayeq.online](https://daqayeq.online) to [daqayeq.com](https://daqayeq.com) in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
 
 #### 🏥 Medical Onex · Founding Engineer, then Technical Lead
 I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. *(now closed)*
@@ -54,7 +54,7 @@ I built Medical Onex, a B2B healthcare marketplace for manufacturers and distrib
 ### 💼 Experience
 
 - **Co-founder / Tech & Product Lead**, Daqayeq · *Sep 2023 – now*
-  Brought on-demand delivery to Dhlail, then rebuilt the platform in TypeScript. Checkout, logistics, Arabic-first clients, and growth tracking. Part-time, remote from Zarqa.
+  Brought on-demand delivery to Dhlail, then rebuilt the platform from .online to .com in TypeScript. Checkout, logistics, Arabic-first clients, and growth tracking. Part-time, remote from Zarqa.
 - **Product Engineer, Growth**, Aumet · *Apr 2026 – Dec 2026*
   Cut Aumet Pulse onboarding from 2 hours to minutes and stage-1 drop-off from 97% to 56%. Built growth infrastructure with PostHog, AppsFlyer, and MoEngage. Pharmacy discovery, POS PRD, and Saudi market work.
 - **Senior Software Engineer**, Aumet · *Jun 2025 – Apr 2026*
@@ -75,7 +75,7 @@ I built Medical Onex, a B2B healthcare marketplace for manufacturers and distrib
 ### 🏢 Organizations
 
 - **[Daqayeq](https://github.com/daqayeq)** · Co-founder. Delivery marketplace for Dhlail, Zarqa, and nearby towns.
-- **[Medical Onex](https://github.com/Medical-OnEx)** · Founding engineer, then technical lead. Healthcare GTM platform. *(now closed)*
+- **[Onex](https://github.com/Medical-OnEx)** (Medical Onex) · Founding engineer, then technical lead. Healthcare GTM platform. *(now closed)*
 - **[Zahra](https://github.com/velora-app)** · Velora and related apps.
 - **IEEE**, Hashemite University · *Aug 2018 – Aug 2019* · IT Support Specialist
 - **ACM**, Hashemite University · *Mar 2019 – Aug 2019* · Team Coordinator, co-initiated the student chapter
