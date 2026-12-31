@@ -4,17 +4,18 @@
 
 I am a software engineer and technical leader with nearly 10 years in the startup ecosystem, based in **Amman and Zarqa, Jordan**. I work remotely. I build products from zero to production, lead engineering teams, define architecture, and turn business goals into software people actually use.
 
-I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I was a founding engineer and later technical lead at **Medical Onex**, and I recently closed a chapter at **Aumet** as Senior Software Engineer and Product Engineer on Aumet Pulse.
+I co-founded **[Daqayeq](https://daqayeq.com)**, a live delivery marketplace in Dhlail. I also built **Medical Onex**, first as a founding engineer and later as technical lead. I recently closed a chapter at **Aumet** as Senior Software Engineer and Product Engineer on Aumet Pulse.
 
 ---
 
-### 🚀 Products I'm building
+### 🚀 Products
 
 #### 🚚 [Daqayeq](https://daqayeq.com) · Co-founder / Tech & Product Lead
 On-demand delivery for Dhlail and nearby towns. Customers order from partner stores; drivers pick up and deliver. A partner leads business operations.
-- **15,500+ delivered orders · 6,000+ users · 2,100+ active · 62% repeat · 37-minute median delivery**
-- **70 partner stores · 75+ drivers**
 - Rebuilt in TypeScript: customer, delivery, and store-manager apps plus a web dashboard. Live on Google Play and the App Store.
+
+#### 🏥 Medical Onex · Founding Engineer, then Technical Lead
+I built Medical Onex, a B2B healthcare marketplace for manufacturers and distributors. I started as a founding engineer, then led the technology department. *(now closed)*
 
 ---
 
